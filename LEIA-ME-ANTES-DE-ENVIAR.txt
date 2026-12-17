@@ -1,0 +1,14 @@
+PACOTE DE ENTREGA — CLAREIA
+
+1. Faça fork do repositório oficial da DIO:
+   https://github.com/digitalinnovationone/dio-lab-vibe-coding-app-financas
+
+2. Extraia este ZIP e copie README.md, docs/ e evidencias/ para a raiz do fork.
+
+3. Antes de entregar, realize as interações com Copilot e/ou Lovable e adicione capturas reais em evidencias/.
+
+4. Atualize a seção de evidências e personalize a reflexão com o que realmente aconteceu nas interações.
+
+5. Faça commit/push e envie o link público do fork na DIO.
+
+O desafio não exige código do aplicativo. O pacote contém a documentação do conceito e os prompts para orientar as ferramentas de IA.
